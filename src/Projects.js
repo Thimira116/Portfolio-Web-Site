@@ -10,63 +10,44 @@ import BusImg from "./assets/Bus.webp";
 // import EventroImg from "./assets/Eventro.png";
 import AirticketImg from "./assets/Airticket.webp";
 import ConstructionImg from "./assets/Construction.webp";
+import CTransfersImg from "./assets/CTransfers.webp";
+import LavishglowImg from "./assets/Lavishglow.webp";
 
 const projects = [
   {
     title: "Portfolio Website",
     description: "React portfolio with motion effects, responsive layout, and polished presentation.",
-    role: "Frontend & UX",
+    role: "Personal Portfolio",
     category: "Personal",
     github: "https://github.com/Thimira116/Portfolio-Web-Site",
-    live: null,
+    live: "https://thimira116.github.io/Portfolio-Web-Site/",
     image: PortfolioImg,
     tech: ["React", "CSS", "Framer Motion"],
   },
   {
-    title: "Travel Management Website",
-    description: "A travel guide portal built with HTML, Bootstrap, PHP, and MySQL for booking flows.",
-    role: "Full-stack Web App",
-    category: "Personal",
-    github: "https://github.com/Thimira116/Lakvisit-Travelling-Web-Site",
-    live: null,
-    image: LakvisitImg,
-    tech: ["HTML", "Bootstrap", "PHP"],
-  },
-  // {
-  //   title: "Mr Cushion Website",
-  //   description: "Booking and feedback website featuring admin workflows and interactive UI.",
-  //   role: "Frontend + Backend",
-  //   category: "Personal",
-  //   github: "https://github.com/Thimira116/mr_cushion",
-  //   live: null,
-  //   image: MrCushionImg,
-  //   tech: ["HTML", "PHP", "MySQL"],
-  // },
-  {
-    title: "POS System",
-    description: "Grocery billing and inventory system built with Python for desktop usage.",
-    role: "Product Logic",
-    category: "Personal",
-    github: "https://github.com/Thimira116/POS-System",
-    live: null,
-    image: POSImg,
-    tech: ["Python", "Automation", "Inventory"],
-  },
-  {
-    title: "Web-Based POS System",
-    description: "Advanced POS system for grocery stores using PHP and MySQL with admin controls.",
-    role: "Full-stack System",
-    category: "Personal",
+    title: "Ceylon Transfers",
+    description: "A vehical renting service providing website.",
+    role: "Vehical Renting Website",
+    category: "Professional",
     github: null,
-    sourceCodePrivate: true,
-    live: null,
-    image: WPOSImg,
-    tech: ["PHP", "MySQL", "Bootstrap"],
+    live: "https://ceylontransfers.com/",
+    image: CTransfersImg,
+    tech: ["Wordpress", "CSS", "Js"],
+  },
+  {
+    title: "Lavish Glow",
+    description: "A cosmetics product selling website.",
+    role: "E-commerce Website",
+    category: "Professional",
+    github: null,
+    live: "https://lavishglow.lk/",
+    image: LavishglowImg,
+    tech: ["Wordpress", "CSS"],
   },
   {
     title: "Bus Time Table Website",
     description: "Final academic project with admin panel for scheduling bus routes and times.",
-    role: "Project Management",
+    role: "Bus Time Table System",
     category: "Academic",
     github: null,
     sourceCodePrivate: true,
@@ -74,16 +55,17 @@ const projects = [
     image: BusImg,
     tech: ["HTML", "PHP", "CSS"],
   },
-  // {
-  //   title: "Eventro.lk",
-  //   description: "Group event booking site designed for venue management and customer booking.",
-  //   role: "Group Project",
-  //   category: "Academic",
-  // github: "https://github.com/Thimira116/Eventro.lk",
-  //   live: "https://eventro.lk/",
-  //   image: EventroImg,
-  //   tech: ["Bootstrap", "PHP", "CSS"],
-  // },
+  {
+    title: "Web-Based POS System",
+    description: "Advanced POS system for grocery stores using PHP and MySQL with admin controls.",
+    role: "POS System",
+    category: "Personal",
+    github: null,
+    sourceCodePrivate: true,
+    live: null,
+    image: WPOSImg,
+    tech: ["PHP", "MySQL", "Bootstrap"],
+  },
   {
     title: "Air Ticket Booking System",
     description: "A ticket booking system with travel destination information.",
@@ -97,13 +79,55 @@ const projects = [
   {
     title: "Project Management System",
     description: "A system for managing and tracking project progress and resources.",
-    role: "Project Management",
+    role: "Project Management System",
     category: "Academic",
     github: "https://github.com/Thimira116/Construction_Project_Management_System",
     live: null,
     image: ConstructionImg,
     tech: ["HTML", "PHP", "CSS"],
+  },
+  {
+    title: "POS System",
+    description: "Grocery billing and inventory system built with Python for desktop usage.",
+    role: "POS System",
+    category: "Personal",
+    github: "https://github.com/Thimira116/POS-System",
+    live: null,
+    image: POSImg,
+    tech: ["Python", "Automation", "Inventory"],
+  },
+  {
+    title: "Travel Management Website",
+    description: "A travel guide portal built with HTML, Bootstrap, PHP, and MySQL for booking flows.",
+    role: "Tourism Website",
+    category: "Personal",
+    github: "https://github.com/Thimira116/Lakvisit-Travelling-Web-Site",
+    live: null,
+    image: LakvisitImg,
+    tech: ["HTML", "Bootstrap", "PHP"],
   }
+  // {
+  //   title: "Mr Cushion Website",
+  //   description: "Booking and feedback website featuring admin workflows and interactive UI.",
+  //   role: "Frontend + Backend",
+  //   category: "Personal",
+  //   github: "https://github.com/Thimira116/mr_cushion",
+  //   live: null,
+  //   image: MrCushionImg,
+  //   tech: ["HTML", "PHP", "MySQL"],
+  // },
+  
+  // {
+  //   title: "Eventro.lk",
+  //   description: "Group event booking site designed for venue management and customer booking.",
+  //   role: "Group Project",
+  //   category: "Academic",
+  //   github: "https://github.com/Thimira116/Eventro.lk",
+  //   live: "https://eventro.lk/",
+  //   image: EventroImg,
+  //   tech: ["Bootstrap", "PHP", "CSS"],
+  // },
+  
 ];
 
 function Projects() {
@@ -193,7 +217,7 @@ function Projects() {
                         rel="noopener noreferrer"
                         className="project-button secondary-button"
                       >
-                        Live Demo
+                        Live View
                       </a>
                     )}
                   </div>

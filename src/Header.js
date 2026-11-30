@@ -54,6 +54,9 @@ function Header() {
           <NavLink to="/projects" className={({ isActive }) => (isActive ? "active" : "")} onClick={() => setIsOpen(false)}>
             Projects
           </NavLink>
+          <NavLink to="/achievements" className={({ isActive }) => (isActive ? "active" : "")} onClick={() => setIsOpen(false)}>
+            Achievements
+          </NavLink>
           <NavLink to="/contact" className={({ isActive }) => (isActive ? "active" : "")} onClick={() => setIsOpen(false)}>
             Contact
           </NavLink>
