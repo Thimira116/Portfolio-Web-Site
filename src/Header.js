@@ -25,7 +25,12 @@ function Header() {
   return (
     <header className={isOpen ? "portfolio-header menu-open" : "portfolio-header"}>
       <div className="container">
-        <Link to="/" className="logo-link" aria-label="Thimira Savinda home">
+        <Link
+          to="/"
+          className="logo-link"
+          aria-label="Thimira Savinda home"
+          onClick={() => setIsOpen(false)}
+        >
           <span className="logo">
             Thimira<span> Savinda</span>
           </span>
