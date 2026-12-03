@@ -12,6 +12,7 @@ import AirticketImg from "./assets/Airticket.webp";
 import ConstructionImg from "./assets/Construction.webp";
 import CTransfersImg from "./assets/CTransfers.webp";
 import LavishglowImg from "./assets/Lavishglow.webp";
+import MilroyImg from "./assets/Milroy.webp";
 
 const projects = [
   {
@@ -25,6 +26,16 @@ const projects = [
     tech: ["React", "CSS", "Framer Motion"],
   },
   {
+    title: "Milroy Lanka Travels",
+    description: "A travel management and tour booking website.",
+    role: "Inbound Tourism Website",
+    category: "Professional",
+    github: null,
+    live: "https://milroylankatravels.com/",
+    image: MilroyImg,
+    tech: ["Wordpress", "CSS", "JS"],
+  },
+  {
     title: "Ceylon Transfers",
     description: "A vehical renting service providing website.",
     role: "Vehical Renting Website",
@@ -32,7 +43,7 @@ const projects = [
     github: null,
     live: "https://ceylontransfers.com/",
     image: CTransfersImg,
-    tech: ["Wordpress", "CSS", "Js"],
+    tech: ["Wordpress", "CSS", "JS"],
   },
   {
     title: "Lavish Glow",
@@ -42,7 +53,7 @@ const projects = [
     github: null,
     live: "https://lavishglow.lk/",
     image: LavishglowImg,
-    tech: ["Wordpress", "CSS"],
+    tech: ["Wordpress", "CSS", "JS"],
   },
   {
     title: "Bus Time Table Website",
@@ -53,7 +64,7 @@ const projects = [
     sourceCodePrivate: true,
     live: null,
     image: BusImg,
-    tech: ["HTML", "PHP", "CSS"],
+    tech: ["HTML", "PHP", "CSS", "MYSQL", "Bootstrap"],
   },
   {
     title: "Web-Based POS System",
@@ -94,7 +105,7 @@ const projects = [
     github: "https://github.com/Thimira116/POS-System",
     live: null,
     image: POSImg,
-    tech: ["Python", "Automation", "Inventory"],
+    tech: ["Python", "Tkinter", "SQLite"],
   },
   {
     title: "Travel Management Website",
@@ -198,30 +209,35 @@ function Projects() {
                     <span key={item}>{item}</span>
                   ))}
                 </div>
-                {(project.github || project.live) && (
-                  <div className="project-buttons">
-                    {project.github && (
-                      <a
-                        href={project.github}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="project-button"
-                      >
-                        View Code
-                      </a>
-                    )}
-                    {project.live && (
-                      <a
-                        href={project.live}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="project-button secondary-button"
-                      >
-                        Live View
-                      </a>
-                    )}
-                  </div>
-                )}
+                <div
+                  className="project-buttons"
+                  aria-hidden={!project.github && !project.live}
+                >
+                  {(project.github || project.live) && (
+                    <>
+                      {project.github && (
+                        <a
+                          href={project.github}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="project-button"
+                        >
+                          View Code
+                        </a>
+                      )}
+                      {project.live && (
+                        <a
+                          href={project.live}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="project-button secondary-button"
+                        >
+                          Live View
+                        </a>
+                      )}
+                    </>
+                  )}
+                </div>
               </div>
             </motion.div>
           ))
