@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/Portfolio-Web-Site/static/css/main.bf8376ef.css",
-    "main.js": "/Portfolio-Web-Site/static/js/main.c9541062.js",
+    "main.css": "/Portfolio-Web-Site/static/css/main.70524701.css",
+    "main.js": "/Portfolio-Web-Site/static/js/main.ec7ae168.js",
     "static/js/453.f635793e.chunk.js": "/Portfolio-Web-Site/static/js/453.f635793e.chunk.js",
     "static/media/Innovision 2.webp": "/Portfolio-Web-Site/static/media/Innovision 2.ae2f78bbc1013770a50e.webp",
     "static/media/Aquinas 2.webp": "/Portfolio-Web-Site/static/media/Aquinas 2.4f1bfc48861d50a5a8f7.webp",
@@ -10,6 +10,7 @@
     "static/media/CTransfers.webp": "/Portfolio-Web-Site/static/media/CTransfers.8efb763ca031f1241b1b.webp",
     "static/media/Lavishglow.webp": "/Portfolio-Web-Site/static/media/Lavishglow.9b299f6b2f967843d4fa.webp",
     "static/media/Lakvisit.webp": "/Portfolio-Web-Site/static/media/Lakvisit.9e57e1330e026822fb6e.webp",
+    "static/media/Milroy.webp": "/Portfolio-Web-Site/static/media/Milroy.06a35833c6b20c833b8d.webp",
     "static/media/Portfolio.webp": "/Portfolio-Web-Site/static/media/Portfolio.e90fd810c2078b9f6e7a.webp",
     "static/media/Innovision 1.webp": "/Portfolio-Web-Site/static/media/Innovision 1.210cb9cec79477a838e6.webp",
     "static/media/Bus.webp": "/Portfolio-Web-Site/static/media/Bus.e0ed0fa289c2284f7294.webp",
@@ -20,12 +21,12 @@
     "static/media/POS.webp": "/Portfolio-Web-Site/static/media/POS.d96a0f08b19184e2994e.webp",
     "static/media/Construction.webp": "/Portfolio-Web-Site/static/media/Construction.6b13968d39ac7d3b87f9.webp",
     "index.html": "/Portfolio-Web-Site/index.html",
-    "main.bf8376ef.css.map": "/Portfolio-Web-Site/static/css/main.bf8376ef.css.map",
-    "main.c9541062.js.map": "/Portfolio-Web-Site/static/js/main.c9541062.js.map",
+    "main.70524701.css.map": "/Portfolio-Web-Site/static/css/main.70524701.css.map",
+    "main.ec7ae168.js.map": "/Portfolio-Web-Site/static/js/main.ec7ae168.js.map",
     "453.f635793e.chunk.js.map": "/Portfolio-Web-Site/static/js/453.f635793e.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.bf8376ef.css",
-    "static/js/main.c9541062.js"
+    "static/css/main.70524701.css",
+    "static/js/main.ec7ae168.js"
   ]
 }
