@@ -5212,7 +5212,7 @@ body.light-mode .portfolio-header .theme-toggle {
   }
 
   .portfolio-header.menu-open {
-    background: rgba(4, 8, 14, 0.92);
+    background: #04080e;
     box-shadow: 0 12px 40px rgba(0, 0, 0, 0.24);
   }
 
@@ -5222,10 +5222,15 @@ body.light-mode .portfolio-header .theme-toggle {
     left: 0;
     width: auto;
     transform: none;
-    background: rgba(4, 8, 14, 0.92);
+    background: #04080e;
     box-shadow: 0 12px 40px rgba(0, 0, 0, 0.24);
     backdrop-filter: blur(18px);
     -webkit-backdrop-filter: blur(18px);
+  }
+
+  .portfolio-header .nav-links.open {
+    max-height: min(26rem, calc(100vh - 72px));
+    overflow-y: auto;
   }
 
   body.light-mode .portfolio-header {
@@ -5233,13 +5238,13 @@ body.light-mode .portfolio-header .theme-toggle {
   }
 
   body.light-mode .portfolio-header.menu-open {
-    background: rgba(245, 249, 252, 0.94);
+    background: #f5f9fc;
     box-shadow: 0 12px 40px rgba(33, 67, 97, 0.14);
   }
 
   body.light-mode .portfolio-header .nav-links {
     border-color: rgba(57, 112, 160, 0.18);
-    background: rgba(245, 249, 252, 0.94);
+    background: #f5f9fc;
     box-shadow: 0 12px 40px rgba(33, 67, 97, 0.14);
   }
 
